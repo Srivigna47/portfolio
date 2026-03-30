@@ -1,0 +1,22 @@
+body {
+  font-family: Arial;
+  margin: 0;
+}
+
+header {
+  background: black;
+  color: white;
+  padding: 10px;
+  display: flex;
+  justify-content: space-between;
+}
+
+.hero {
+  text-align: center;
+  padding: 100px;
+  background: lightblue;
+}
+
+section {
+  padding: 40px;
+}
